@@ -2,6 +2,7 @@
 
 ### install nodejs
 ```
+sudo apt-get install -y build-essential
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
@@ -48,7 +49,7 @@ to clone kails from github
 ```
 mkdir -p /opt/www/
 cd /opt/www/
-git clone git@github.com:embbnux/kails.git
+git clone https://github.com/embbnux/kails.git
 cd kails
 npm i
 # compile assets
