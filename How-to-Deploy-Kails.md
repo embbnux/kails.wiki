@@ -99,4 +99,4 @@ sudo service nginx restart
 ```
 
 ## install with docker
-### coming soon
+[How to Deploy Kails with docker](https://github.com/embbnux/kails/wiki/How-to-Deploy-Kails-with-docker)
