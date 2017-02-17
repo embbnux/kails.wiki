@@ -55,6 +55,7 @@ cd kails
 npm i
 # compile assets
 npm run assets_compile
+npm run build
 # start app
 npm run pm2
 # restart app
